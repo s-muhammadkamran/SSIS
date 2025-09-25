@@ -26,7 +26,7 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">DESK-SMK</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAnP6GfZzHe0qRQjmcZ9a8MgAAAAACAAAAAAAQZgAAAAEAACAAAAAJSGhtHTF0HUXZXPniQ5msId2tCa4YpP/isHK4Naas8gAAAAAOgAAAAAIAACAAAACuqeBcNNm5431RnjogMqFVpsrLBmnM0vU6KTb7Ez1ZVpAAAACSoBT6Xla21BZPfSgLVgu/V/JRXna8tDojJF9osd94ET5X9wuAMjeRNe6gQ1jcGnM0Co3p0u6wPMwc0UD9SsaSNbuIr9VPHMfbqWZX788EXKLqwto59zGPB0FBnmND/1FUBmeG+opjm1UQWsU4KJYe+2YOa5aCrDC3vZhLiIxQ5l+qJaDGNnJVpIK1FJVaXWVAAAAAoBOPmdxyItJfu/uJCOsY0YnzksmB2HPOuAfl8ho5XuVCUmSsxMPvMKLsVejRlu1tD5mRu/Ta2FW9XazKjK46tA==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAnP6GfZzHe0qRQjmcZ9a8MgAAAAACAAAAAAAQZgAAAAEAACAAAADUCfeLvKqvb0tfA893dmDbsFhK2ugKEV2/R+pko49Z5QAAAAAOgAAAAAIAACAAAADoPkU75vbpa3ih48otOPic2AZAnlaUIW/6IOANMHpOu5AAAACiA+FdvZKSXqlNdhDLCRt1WKwDGWSBrtch2K1HrMjEi5mLinAVXNGQzbNDKW1pmQORPW/LvrAFeudvOTmBHrL68OyxGXbqifIxFJ9yWR/bKqe314rY8/cdE9dVrIBdgajrQwdieSaFLxc0zgpq9bAmhXmcFobydaHP40q33rC16/0a1N2ZDePAwYVb67zCUSVAAAAARs9oK5zy77q3v+bku9wDCcfyuhTygg+31GN931XmZ4yj4hP0BaiDrmhVI/P8r3BC61rbZO5wnIa/x351sCrsEg==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
@@ -38,6 +38,7 @@
           <SSIS:Package SSIS:Name="Sampling_Pkg.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="Sort_Pkg.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="ExcelSource_pkg.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="Package1.dtsx" SSIS:EntryPoint="1" />
         </SSIS:Packages>
         <SSIS:ConnectionManagers />
         <SSIS:DeploymentInfo>
@@ -1690,6 +1691,23 @@
                   </SSIS:Properties>
                 </SSIS:Parameter>
               </SSIS:Parameters>
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="Package1.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{EF564E6E-C20B-49CB-A474-AE8821C63927}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{DEDCBC3D-4A15-4AF2-BA6F-A2BEA6A746B7}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
             </SSIS:PackageMetaData>
           </SSIS:PackageInfo>
         </SSIS:DeploymentInfo>
